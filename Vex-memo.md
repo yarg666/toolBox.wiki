@@ -1,13 +1,13 @@
 * <a href="#rotateScatter">rotate</a>
 * <a href="#pcopenTourbillonSetup">pcopenTourbillonSetup</a>
 * <a href="#pcopenFillHoles">pcopenFillHoles</a>
-* <a href="#volumeSample"volumeSample</a>
+* <a href="#volumeSample">volumeSample</a>
 * <a href="#opinputpath">opinputpath</a>
 * <a href="#moduloBooleen">moduloBooleen</a>
-* <a href="opdigits"opdigits</a>
+* <a href="#opdigits"opdigits</a>
 * <a href="#relbbox">relbbox</a>
 * <a href="#fitRange">fitRange</a>
-* <a href="#stamp>stamp</a>
+* <a href="#stamp">stamp</a>
 * <a href="#quickIf">quickIf</a>
 * <a href="#group">group</a>
 
