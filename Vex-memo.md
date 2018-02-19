@@ -1,33 +1,47 @@
-* <a href="#expressionIAlwaysForget">expressionIAlwaysForget</a>
 * <a href="#rotateScatter">rotate</a>
 * <a href="#pcopenTourbillonSetup">pcopenTourbillonSetup</a>
 * <a href="#pcopenFillHoles">pcopenFillHoles</a>
+* <a href="#volumeSample"volumeSample</a>
+* <a href="#opinputpath">opinputpath</a>
+* <a href="#moduloBooleen">moduloBooleen</a>
+* <a href="opdigits"opdigits</a>
+* <a href="#relbbox">relbbox</a>
+* <a href="#fitRange">fitRange</a>
+* <a href="#stamp>stamp</a>
+* <a href="#quickIf">quickIf</a>
+* <a href="#group">group</a>
 
-<h5><a id="expressionIAlwaysForget"></a>expressionIAlwaysForget</h5>
-<h5>Quicky IF</h5>
+<h5><a id="group"></a>group</h5>
+
+```c++
+if (@group_openEdge==1){
+i@openEdge = 1;
+}
+```
+<h5><a id="quickIf"></a>quickIf</h5>
 
 ```c++
 // expression if rapide
 if (@Frame% 5 == 0 , 1, 0) // return if @Frame == 0 then 1 else 0
 ```
-<h5>Stamp</h5>
+<h5><a id="stamp"></a>stamp</h5>
 
 ```c++
 //stamp syntax
 stamp ("../copy",myAtt,0) // stamp ("path",stampParam,default value) 
 ```
-<h5>fitRange</h5>
+<h5><a id="fitRange"></a>fitRange</h5>
 
 ```c++
 fit($F,$FSTART,$FEND,0,1) // map a parameter based on the frame range
 ```
-<h5>relbbox</h5>
+<h5><a id="relbbox"></a>relbbox</h5>
 
 ```c++
 // remap the bbox from 0 to 1 for each dimension
 vector bbox = relbbox(0,@P);
 ```
-<h5>opdigits</h5>
+<h5><a id="opdigits"></a>opdigits</h5>
 
 ```c++
 opdigits(".") // resturn the last number of the current node name 
@@ -35,19 +49,19 @@ opdigits(".") // resturn the last number of the current node name
 ../path_`opdigits(".")`_$F5.bgeo.sc //dans un pathé mettre des backticks
 
 ```
-<h5>moduloBooleen</h5>
+<h5><a id="moduloBooleen"></a>moduloBooleen</h5>
 
 ```c++
 $F%100==1 // if modulo de 100 is true 1 if false 0
 floor(fit($F%100,0,100,0,1.1)) // return 1 ou 0 toute les 100 frames
 ```
-<h5>opinputpath</h5>
+<h5><a id="opinputpath"></a>opinputpath</h5>
 
 ```c++
 //opinputpath return the input path (0,1,2,3)
 centroid(opinputpath('.',0),D_X) // exemple with centroid
 ```
-<h5>volumeSample</h5>
+<h5><a id="volumeSample"></a>volumeSample</h5>
 
 ```c+++
 if (volumeSample(1,"surface",@P))removepoint(0,@P); //supprime en fction d'un volume
