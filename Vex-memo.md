@@ -4,7 +4,7 @@
 * <a href="#volumeSample">volumeSample</a>
 * <a href="#opinputpath">opinputpath</a>
 * <a href="#moduloBooleen">moduloBooleen</a>
-* <a href="#opdigits"opdigits</a>
+* <a href="#opdigits">opdigits</a>
 * <a href="#relbbox">relbbox</a>
 * <a href="#fitRange">fitRange</a>
 * <a href="#stamp">stamp</a>
