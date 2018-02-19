@@ -1,3 +1,48 @@
+* <a href="#lesBasics">lesBasics</a>
+* <a href="#createnodeToMousePos">createnodeToMousePos</a>
+* <a href="#callbackScript">callbackScript</a>
+* <a href="#parmTemplate">parmTemplate</a>
+
+
+<h5><a id="parmTemplate"></a>parmTemplate</h5>
+
+```python
+
+#parmTemplate reveal code
+print hou.parm("/obj/sphere/anyparm").parmTemplate().asCode()
+parm_group = resSim.parmTemplateGroup()
+parm_folder = hou.FolderParmTemplate("folder","resSim")
+parm_folder.addParmTemplate(hou.FloatParmTemplate("flipSim","flipSim",1))
+parm_folder.addParmTemplate(hou.FloatParmTemplate("pyroSim","pyroSim",1))
+parm_group.append(parm_folder)
+resSim.setParmTemplateGroup(parm_group)
+
+```
+
+<h5><a id="callbackScript"></a>callbackScript</h5>
+
+```python
+
+#callbackScript
+
+comming soon 
+
+
+```
+
+<h5><a id="createnodeToMousePos"></a>createnodeToMousePos</h5>
+
+```python
+
+p.hou.ui.paneTabofType(hou.paneTabType.NetworkEditor)
+position=p.selectPosition()
+newNode=p.pwd().createNode("box")
+newNode.setPosition(position)
+
+```
+
+<h5><a id="lesBasics"></a>lesBasics</h5>
+
 ```python
 
 #generalCommand
@@ -25,7 +70,7 @@ ballTx =ball.parm("tx")
 print ball.evalParm("tx")
 for parm in ball.parm
 	print parm.name()
-ball.setParms({"tx:6}
+ball.setParms({"tx":6})
 #input et output
 merge = hou.node(mypath)
 for input in merge.inputs()
@@ -52,6 +97,7 @@ ball.isDisplayFlagSet(False)
 ball.setDislayFlag(True)
 ball.isObjectDisplayed()
 node.setGenericFlag(hou.nodeFlag.DisplayComment,True)
+hou.ui.displayMessage("hello")
 
 #matrices
 parent = ball.parentAndSubnetTransform()
@@ -71,15 +117,6 @@ point = geo.createPoint() #cree un point
 point.setPosition((0,0,0))
  
 poly = geo.createPolygon()
-  
-# Kwargs to access digital asset data
-#callback
-def onButtonPress(me,parm):
-
-#python et digital assets
-import toolutils
-extra= toolutilscreateModuleFromSection('extra''ExtraPython')
-def nodeId(node):
-
+ 
 
 ```
