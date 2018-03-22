@@ -47,6 +47,7 @@ vector bbox = relbbox(0,@P);
 opdigits(".") // resturn the last number of the current node name 
 // if name = mountain2 it will return 2
 ../path_`opdigits(".")`_$F5.bgeo.sc //dans un pathé mettre des backticks
+../path_`padzero(4,opdigits("."))`_$F5.bgeo.sc // node name = blabla_47, `padzero(4,opdigits("."))` = 0047
 
 ```
 <h5><a id="moduloBooleen"></a>moduloBooleen</h5>
