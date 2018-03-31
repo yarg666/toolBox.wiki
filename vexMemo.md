@@ -1,3 +1,5 @@
+
+
 * <a href="#rotateScatter">rotate</a>
 * <a href="#pcopenTourbillonSetup">pcopenTourbillonSetup</a>
 * <a href="#pcopenFillHoles">pcopenFillHoles</a>
@@ -10,6 +12,13 @@
 * <a href="#stamp">stamp</a>
 * <a href="#quickIf">quickIf</a>
 * <a href="#group">group</a>
+* <a href="#detaiAttribute">detaiAttribute</a>
+
+<h5><a id="detaiAttribute"></a>detaiAttribute</h5>
+
+```c++
+detail("../foreach_begin2_metadata1/","iteration", 0) // in a for each get iteration attribute
+```
 
 <h5><a id="group"></a>group</h5>
 
