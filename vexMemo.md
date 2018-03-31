@@ -12,9 +12,9 @@
 * <a href="#stamp">stamp</a>
 * <a href="#quickIf">quickIf</a>
 * <a href="#group">group</a>
-* <a href="#detaiAttribute">detaiAttribute</a>
+* <a href="#detailAttribute">detailAttribute</a>
 
-<h5><a id="detaiAttribute"></a>detaiAttribute</h5>
+<h5><a id="detailAttribute"></a>detailAttribute</h5>
 
 ```c++
 detail("../foreach_begin2_metadata1/","iteration", 0) // in a for each get iteration attribute
