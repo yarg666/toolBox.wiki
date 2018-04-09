@@ -13,6 +13,15 @@
 * <a href="#quickIf">quickIf</a>
 * <a href="#group">group</a>
 * <a href="#detailAttribute">detailAttribute</a>
+* <a href="#selectBydistance">selectBydistance</a>
+
+<h5><a id="selectBydistance"></a>selectBydistance</h5>
+
+```c++
+int pcOpenTemp = pcopen(0,"P",@P,ch("dist"),100);
+@Cd = fit(pcnumfound(pcOpenTemp),0,100,0,1);
+if (@Cd<0.1) removepoint(0,@ptnum);
+```
 
 <h5><a id="detailAttribute"></a>detailAttribute</h5>
 
