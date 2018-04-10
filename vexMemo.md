@@ -13,9 +13,16 @@
 * <a href="#quickIf">quickIf</a>
 * <a href="#group">group</a>
 * <a href="#detailAttribute">detailAttribute</a>
-* <a href="#selectBydistance">selectBydistance</a>
+* <a href="#selectBydensite">selectBydensite</a>
+* <a href="#getAttibuteByNearpoint">getAttibuteByNearpoint</a>
 
-<h5><a id="selectBydistance"></a>selectBydistance</h5>
+<h5><a id="getAttibuteByNearpoint"></a>getAttibuteByNearpoint</h5>
+
+```c++
+@Cd=point(1,"Cd",nearpoint(1,@P,@dist));
+```
+
+<h5><a id="selectBydensite"></a>selectBydensite</h5>
 
 ```c++
 int pcOpenTemp = pcopen(0,"P",@P,ch("dist"),100);
