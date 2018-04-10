@@ -19,7 +19,7 @@
 <h5><a id="getAttibuteByNearpoint"></a>getAttibuteByNearpoint</h5>
 
 ```c++
-@Cd=point(1,"Cd",nearpoint(1,@P,@dist));
+@Cd=point(1,"Cd",nearpoint(1,@P,ch("dist")));
 ```
 
 <h5><a id="selectBydensite"></a>selectBydensite</h5>
