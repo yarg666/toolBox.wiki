@@ -14,9 +14,9 @@
 * <a href="#group">group</a>
 * <a href="#detailAttribute">detailAttribute</a>
 * <a href="#selectBydensite">selectBydensite</a>
-* <a href="#getAttibuteByNearpoint">getAttibuteByNearpoint</a>
+* <a href="#pointAttributeByNearpointDist">pointAttributeByNearpointDist</a>
 
-<h5><a id="getAttibuteByNearpoint"></a>getAttibuteByNearpoint</h5>
+<h5><a id="pointAttributeByNearpointDist"></a>pointAttributeByNearpointDist</h5>
 
 ```c++
 @Cd=point(1,"Cd",nearpoint(1,@P,ch("dist")));
