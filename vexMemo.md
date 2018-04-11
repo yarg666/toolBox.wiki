@@ -16,6 +16,14 @@
 * <a href="#selectBydensite">selectBydensite</a>
 * <a href="#pointAttributeByNearpointDist">pointAttributeByNearpointDist</a>
 
+* <a href="#getOpinput1Attribute">getOpinput1Attribute</a>
+
+<h5><a id="getOpinput1Attribute"></a>getOpinput1Attribute</h5>
+
+```c++
+float current = @opinput1_Cd.r;
+```
+
 <h5><a id="pointAttributeByNearpointDist"></a>pointAttributeByNearpointDist</h5>
 
 ```c++
