@@ -18,6 +18,19 @@
 
 * <a href="#getOpinput1Attribute">getOpinput1Attribute</a>
 
+* <a href="#rotateEachPoint">rotateEachPoint</a>
+
+<h5><a id="rotateEachPoint"></a>rotateEachPoint</h5>
+
+```c++
+vector axis = vector(rand(@ptnum));
+float angle = radians(ch('amount'));
+matrix3 m = ident();
+ 
+rotate(m, angle, axis);
+@orient = quaternion(m);
+```
+
 <h5><a id="getOpinput1Attribute"></a>getOpinput1Attribute</h5>
 
 ```c++
